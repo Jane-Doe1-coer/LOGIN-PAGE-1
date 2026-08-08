@@ -1,0 +1,15 @@
+{
+  "name": "login-page-2",
+  "version": "1.0.0",
+  "description": "Animated login page served on Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
